@@ -1,0 +1,14 @@
+{
+  "name": "solarvis",
+  "displayName": "solarVis",
+  "version": "1.0.0",
+  "description": "Read and update the leads, contacts, projects, designs and proposals of a solarVis account. Every change is shown as a plan before it is saved.",
+  "author": { "name": "solarVis", "url": "https://solarvis.co" },
+  "homepage": "https://solarvis.co",
+  "license": "Apache-2.0",
+  "keywords": ["solar", "crm", "proposals", "pv-design"],
+  "icon": "./logo.svg",
+  "supportUrl": "https://solarvis.co/company/contact",
+  "privacyPolicyUrl": "https://solarvis.co/legal/privacy",
+  "termsOfServiceUrl": "https://solarvis.co/legal/terms"
+}

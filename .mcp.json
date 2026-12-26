@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "solarvis": { "type": "http", "url": "https://mcp.solarvis.co/mcp" }
+  }
+}
