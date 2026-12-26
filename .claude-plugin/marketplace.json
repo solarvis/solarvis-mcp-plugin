@@ -1,0 +1,12 @@
+{
+  "name": "solarvis",
+  "owner": { "name": "solarVis", "url": "https://solarvis.co" },
+  "description": "The solarVis plugin for Claude.",
+  "plugins": [
+    {
+      "name": "solarvis",
+      "source": "./",
+      "description": "Read and update the leads, contacts, projects, designs and proposals of a solarVis account."
+    }
+  ]
+}

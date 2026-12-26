@@ -8,6 +8,14 @@ The plugin adds one remote MCP server, `https://mcp.solarvis.co/mcp`. Through it
 
 A change is never saved on the first call. The tool returns a plan of what would change, Claude shows it to you, and the change is applied only after you agree.
 
+## Installing
+
+In Claude Code 2.1.275 or later:
+
+```
+/plugin install solarvis --marketplace solarvis/solarvis-mcp-plugin
+```
+
 ## Signing in
 
 The first use opens the solarVis sign-in page in your browser. You choose what the connection may read and write. Your company needs a solarVis subscription that includes API and integrations.
